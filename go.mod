@@ -1,10 +1,10 @@
 module github.com/vkdprojects/vkd
 
-go 1.25.8
+go 1.26
 
 require (
 	charm.land/huh/v2 v2.0.3
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	gopkg.in/yaml.v3 v3.0.1
 )
 
